@@ -64,6 +64,13 @@ export const empresa = {
       foto: "/images/Alexander.jpeg",
       alt: "Foto de Alexander Montenegro",
       descricao: "Responsável por planejar estratégias de divulgação, fortalecer a marca e atrair novos clientes."
+    },
+    {
+      nome: "Danrlei Orric",
+      cargo: "Analista de Suporte Técnico",
+      foto: "/images/Danrlei.jpeg",
+      alt: "Foto de Danrlei Orric",
+      descricao: "Responsável por oferecer suporte técnico, solucionar problemas de informática e garantir o bom funcionamento dos sistemas e equipamentos da empresa"
     }
   ]
 };
